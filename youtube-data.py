@@ -206,7 +206,7 @@ if (input_aa.lower()).startswith("u"):
     print("numPlays: ", my_numPlays)
 
     input_bb = input('Do you wish to update db with these values y|n?: ')
-    if input_bb == "y":
+    if (input_bb.lower()).startswith("y"):
         print("updating database!")
         db_update([music_vid, my_title, my_artist, my_description, my_pubDate, my_updatedDate, my_gender, my_genre, my_type, my_numPlays])
     else:
